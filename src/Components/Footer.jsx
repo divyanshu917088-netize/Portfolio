@@ -126,10 +126,18 @@ const Footer = () => {
               Let's Connect
             </h3>
 
+            <div>
+              <p>📞 : +919170880284</p>
+              <p>✉ : divyanshu917088@gmail.com</p> <br /> 
+
+            </div>
+
+
             <p className="text-sm leading-7 mb-5">
               Have a project or opportunity? Feel free to contact me.
             </p>
 
+            
             <a
               href="#contact"
               className="inline-block px-5 py-2 rounded-lg bg-blue-500

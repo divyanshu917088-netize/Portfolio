@@ -14,16 +14,16 @@ const Education = () => {
     {
       degree: 'Higher Secondary (12th)',
       field: 'Science',
-      college: 'Your School Name',
+      college: 'SAPS Public School Raebareli Uttar Pradesh',
       year: '2022 - 2023',
       score: '66%'
     },
     {
       degree: 'Secondary (10th)',
       field: 'School Education',
-      college: 'Your School Name',
+      college: 'SAPS Public School Raebareli Uttar Pradesh',
       year: '2020 - 2021',
-      score: 'Your Percentage'
+      score: '80%'
     }
   ]
 
