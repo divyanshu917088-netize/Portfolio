@@ -14,14 +14,14 @@ const Education = () => {
     {
       degree: 'Higher Secondary (12th)',
       field: 'Science',
-      college: 'SAPS Public School Raebareli Uttar Pradesh',
+      college: 'SASN Public School Unchahar Raebareli Uttar Pradesh',
       year: '2022 - 2023',
       score: '66%'
     },
     {
       degree: 'Secondary (10th)',
       field: 'School Education',
-      college: 'SAPS Public School Raebareli Uttar Pradesh',
+      college: 'SASN Public School Unchahar Raebareli Uttar Pradesh',
       year: '2020 - 2021',
       score: '80%'
     }

@@ -71,7 +71,7 @@ const About = () => {
               <InfoCard
                 icon={<MapPin />}
                 title="Location"
-                value="Uttar Pradesh, India"
+                value="Derabssi SAS Nager Mohali, India"
               />
 
               <InfoCard

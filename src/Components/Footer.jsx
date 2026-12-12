@@ -128,7 +128,7 @@ const Footer = () => {
 
             <div>
               <p>📞 : +919170880284</p>
-              <p>✉ : divyanshu917088@gmail.com</p> <br /> 
+              <p> ✉: divyanshu917088@gmail.com</p> <br /> 
 
             </div>
 
